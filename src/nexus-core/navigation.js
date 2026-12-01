@@ -56,7 +56,7 @@ const navigation = [
       "SUPNex",
       "NEXHealth",
       "NEXMaint",
-      "NEXDefence",
+      "NexWatch",
       "NEXAgent",
       "DocuNEX",
     ],

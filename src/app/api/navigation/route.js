@@ -56,7 +56,7 @@ const staticNavData = [
       { id: "supnex", label: "SUPNex", url: "" },
       { id: "nexhealth", label: "NEXHealth", url: "" },
       { id: "nexmaint", label: "NEXMaint", url: "" },
-      { id: "nexdefence", label: "NEXDefence", url: "" },
+      { id: "nexwatch", label: "NexWatch", url: "" },
       { id: "nexagent", label: "NEXAgent", url: "" },
       { id: "docunex", label: "DocuNEX", url: "" }
     ]
